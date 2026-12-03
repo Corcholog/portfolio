@@ -51,7 +51,7 @@ describe("findPlaceholders", () => {
     const tree = {
       meta: { name: "Real" },
       now: {
-        mmm: {
+        flux: {
           intro: "[TBD: intro]",
           bullets: ["ok", { detail: "[TBD: detail]" }],
         },
@@ -59,8 +59,8 @@ describe("findPlaceholders", () => {
     };
 
     expect(findPlaceholders(tree)).toEqual([
-      { path: "now.mmm.intro", text: "[TBD: intro]" },
-      { path: "now.mmm.bullets[1].detail", text: "[TBD: detail]" },
+      { path: "now.flux.intro", text: "[TBD: intro]" },
+      { path: "now.flux.bullets[1].detail", text: "[TBD: detail]" },
     ]);
   });
 

@@ -28,11 +28,6 @@ export type TimelineContent = {
   photoAlt: string | null;
 };
 
-export type PipelineStage = {
-  name: string;
-  detail: string;
-};
-
 export type Content = {
   meta: {
     name: string;
@@ -88,24 +83,6 @@ export type Content = {
   };
   timeline: Record<TimelineId, TimelineContent>;
   now: {
-    mmm: {
-      title: string;
-      intro: string;
-      bullets: string[];
-      /** Placeholders: `{done}`, `{total}`, `{percent}`, `{date}`. */
-      progress: string;
-      reviewerMetric: string;
-      pipeline: {
-        title: string;
-        scout: PipelineStage;
-        translator: PipelineStage;
-        checks: PipelineStage;
-        reviewer: PipelineStage;
-        human: PipelineStage;
-        memory: string;
-        referenceNote: string;
-      };
-    };
     flux: {
       title: string;
       intro: string;

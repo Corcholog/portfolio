@@ -20,7 +20,7 @@ export const cvPath = {
 } as const;
 
 /** Date shown in the footer. Update by hand when the site changes. */
-export const lastUpdated = "2026-11-02";
+export const lastUpdated = "2026-12-03";
 
 export const projectIds = ["rekindle", "lide2", "thesis"] as const;
 export type ProjectId = (typeof projectIds)[number];
@@ -142,13 +142,6 @@ export const timelineFacts: Record<TimelineId, TimelineFacts> = {
   esports: { icon: "award", photo: null },
   today: { icon: "sparkles", photo: null },
 };
-
-export const mmm = {
-  name: "My Merry May",
-  repo: "https://github.com/Corcholog/mmm-spanish-patch",
-  /** Translation progress. Update by hand. */
-  progress: { done: 17250, total: 33135, asOf: "2026-11-02" },
-} as const;
 
 export const flux = {
   name: "Flux",

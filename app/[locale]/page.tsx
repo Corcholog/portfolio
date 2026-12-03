@@ -82,7 +82,7 @@ export default async function HomePage({ params }: PageProps) {
           </div>
         </Section>
         <Section id="now" title={section.now}>
-          <NowSection locale={locale} content={content} />
+          <NowSection content={content} />
         </Section>
         <Section id="contact" title={section.contact}>
           <ContactSection locale={locale} content={content} />

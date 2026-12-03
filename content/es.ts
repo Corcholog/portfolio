@@ -109,7 +109,7 @@ export const es = {
       "En la secundaria pensaba estudiar psicología, hasta que en 5º año conocí la programación. No tenía computadora, así que mi primer programa lo escribí en Java desde el celular: un diálogo que, según tu fecha de nacimiento, te decía si eras mayor de edad.",
       "En 2021 entré a Ingeniería de Sistemas en la UNICEN y elegí dedicarme de lleno a la carrera. Para la tesis quise hacer algo más que una web: con un compañero, y dirigidos por una investigadora del CONICET, realizamos una evaluación comparativa de detección automática de caídas con estimación de pose y redes neuronales/transformers. Fue un desafío y aprendí muchísimo. Me recibí en junio de 2026.",
       "Mi formación no terminó ahí. En 2025 me dieron una beca para realizar una Certificación avanzada en FullStack en el ITBA. En 2026 realicé la Diplomatura en deportes electrónicos en la UNLP.",
-      "Los juegos nunca se fueron. Jugando la Liga Interuniversitaria de Deportes Electrónicos (LIDE) vi que no había un sitio para seguir resultados y estadísticas, así que durante mi pasantía en UNLP Esports lo construí: LIDE 2, la plataforma oficial de la liga. Hoy estoy traduciendo al español una novela visual japonesa de PS2 con un pipeline de agentes de IA.",
+      "Los juegos nunca se fueron. Jugando la Liga Interuniversitaria de Deportes Electrónicos (LIDE) vi que no había un sitio para seguir resultados y estadísticas, así que durante mi pasantía en UNLP Esports lo construí: LIDE 2, la plataforma oficial de la liga.",
     ],
   },
   timeline: {
@@ -177,59 +177,18 @@ export const es = {
     },
     today: {
       when: "Hoy",
-      title: "Rekindle y My Merry May",
-      line: "IA aplicada: retrieval con evals y traducción con agentes.",
+      title: "Rekindle y Flux",
+      line: "IA aplicada: retrieval con LLMs y evals, más herramientas local-first y MCP.",
       photoAlt: null,
     },
   },
   now: {
-    mmm: {
-      title: "My Merry May — traducción de fans al español",
-      intro:
-        "Traducción de fans de My Merry May (PS2) del japonés al español neutro latinoamericano. Se distribuirá solo como parche BPS (todavía sin publicar): el repositorio no contiene datos del juego.",
-      bullets: [
-        "Ingeniería inversa del formato de scripts del juego y del ejecutable, con fuente propia para los acentos.",
-        "Un simulador de pantallas valida cada línea tal como la mostrará el juego, antes de que alguien la juegue.",
-        "Tests de ida y vuelta: reconstruir sin traducción da los 8 archivos de guion idénticos byte a byte.",
-      ],
-      progress: "{done} de {total} entradas ({percent}) al {date}",
-      reviewerMetric:
-        "Al 2 de noviembre: en 68 lotes revisados (15.905 líneas), el revisor modificó el 7,6% de las líneas (10,3% en el último guion, que se redactó en parte con otro modelo), sobre todo por naturalidad y fidelidad.",
-      pipeline: {
-        title: "Cómo se traduce un lote",
-        scout: {
-          name: "Scout",
-          detail: "Lectura por adelantado, una vez por archivo de guion.",
-        },
-        translator: {
-          name: "Traductor",
-          detail: "Un lote por vez, desde el japonés.",
-        },
-        checks: {
-          name: "Chequeos automáticos",
-          detail:
-            "Simulador de pantallas, juego de caracteres y límites de línea y de página.",
-        },
-        reviewer: {
-          name: "Revisor",
-          detail: "Línea por línea contra el japonés.",
-        },
-        human: {
-          name: "Revisión humana",
-          detail: "La hago yo.",
-        },
-        memory:
-          "Memoria compartida entre lotes: guía de estilo, biblia de la historia y notas del scout.",
-        referenceNote:
-          "El parche no oficial en inglés se usa solo como referencia de significado.",
-      },
-    },
     flux: {
       title: "Flux — flujo de caja personal, con un servidor MCP",
       intro:
-        "Una app de escritorio local-first que proyecta mi flujo de caja a 90 días, más un servidor MCP para que mi agente Hermes pueda leer y modificar los mismos datos. Le pregunto a Hermes desde la computadora o desde Telegram, por ejemplo cuánto me queda en el mes o si puedo comprar algo.",
+        "Una app de finanzas personales para escritorio en Windows y Android que proyecta mi flujo de caja a 90 días, más un servidor MCP para que mi agente Hermes pueda leer y modificar los mismos datos. Le pregunto a Hermes desde la computadora o desde Telegram, por ejemplo cuánto me queda en el mes o si puedo comprar algo.",
       bullets: [
-        "Una app de escritorio con Tauri y React y el servidor MCP comparten un mismo archivo SQLite y un mismo motor financiero, así que lo que cambia Hermes se ve en la app.",
+        "Construida con Tauri v2 y React 19 para escritorio en Windows y Android; las apps y el servidor MCP comparten un mismo motor financiero y una base de datos en Turso (libSQL), con SQLite local como alternativa, así que lo que cambia Hermes se ve en todos los dispositivos.",
         "El servidor MCP expone 15 herramientas por stdio, y un archivo de skill le indica a Hermes que lea el saldo actual antes de dar cualquier consejo.",
         "Los ingresos suelen llegar en un día incierto, así que cada ingreso tiene una ventana (por ejemplo del 10 al 15) mientras que los gastos tienen fechas fijas. La proyección dibuja dos caminos: uno optimista, donde el dinero llega al inicio de la ventana, y uno conservador, donde llega al final, y las alertas usan el conservador.",
       ],

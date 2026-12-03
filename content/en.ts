@@ -108,7 +108,7 @@ export const en = {
       "In high school I planned to study psychology, until in my final year I discovered programming. I didn't have a computer, so I wrote my first program in Java on my phone: a dialogue that told you whether you were an adult based on your date of birth.",
       "In 2021 I started Systems Engineering at UNICEN and chose to focus fully on my degree. For my thesis I wanted to do more than a website: with a classmate, and supervised by a CONICET researcher, we ran a comparative evaluation of automatic fall detection with pose estimation and neural networks/transformers. It was a challenge and I learned a lot. I graduated in June 2026.",
       "My education didn't stop there. In 2025 I received a scholarship to complete an Advanced Full-Stack Certification at ITBA. In 2026 I completed the Diploma in Esports at UNLP.",
-      "Games never went away. Playing the Inter-University Esports League (LIDE), I noticed there was no site to follow results and statistics, so during my internship at UNLP Esports I built one: LIDE 2, the league's official platform. Today I'm translating a Japanese PS2 visual novel into Spanish with a pipeline of AI agents.",
+      "Games never went away. Playing the Inter-University Esports League (LIDE), I noticed there was no site to follow results and statistics, so during my internship at UNLP Esports I built one: LIDE 2, the league's official platform.",
     ],
   },
   timeline: {
@@ -176,58 +176,18 @@ export const en = {
     },
     today: {
       when: "Today",
-      title: "Rekindle and My Merry May",
-      line: "Applied AI: retrieval with evals and agent-based translation.",
+      title: "Rekindle and Flux",
+      line: "Applied AI: LLM retrieval with evals, and local-first + MCP tooling.",
       photoAlt: null,
     },
   },
   now: {
-    mmm: {
-      title: "My Merry May — Spanish fan translation",
-      intro:
-        "Fan translation of My Merry May (PS2) from Japanese into neutral Latin American Spanish. It will be distributed only as a BPS patch (not released yet): the repository contains no game data.",
-      bullets: [
-        "Reverse engineering of the game's script format and executable, with a custom font for accented letters.",
-        "A screen simulator validates every line exactly as the game will show it, before anyone plays it.",
-        "Round-trip tests: rebuilding with no translation produces all 8 script files byte-identical.",
-      ],
-      progress: "{done} of {total} entries ({percent}) as of {date}",
-      reviewerMetric:
-        "As of 2 Nov: over 68 reviewed batches (15,905 lines), the reviewer changed 7.6% of lines (10.3% on the latest script, which was drafted partly by a different model), mostly for naturalness and fidelity.",
-      pipeline: {
-        title: "How a batch gets translated",
-        scout: {
-          name: "Scout",
-          detail: "Read-ahead, once per script file.",
-        },
-        translator: {
-          name: "Translator",
-          detail: "One batch at a time, from the Japanese.",
-        },
-        checks: {
-          name: "Automatic checks",
-          detail: "Screen simulator, character set, line and page limits.",
-        },
-        reviewer: {
-          name: "Reviewer",
-          detail: "Line by line against the Japanese.",
-        },
-        human: {
-          name: "Human review",
-          detail: "Done by me.",
-        },
-        memory:
-          "Shared memory across batches: style guide, story bible and scouting notes.",
-        referenceNote:
-          "The unofficial English patch is used only as a reference for meaning.",
-      },
-    },
     flux: {
       title: "Flux — personal cash flow, with an MCP server",
       intro:
-        "A local-first desktop app that projects my cash flow 90 days ahead, plus an MCP server so my Hermes agent can read and update the same data. I ask Hermes from my desktop or from Telegram, for example how much I have left this month or whether I can afford something.",
+        "A personal finance app for Windows desktop and Android that projects my cash flow 90 days ahead, plus an MCP server so my Hermes agent can read and update the same data. I ask Hermes from my desktop or from Telegram, for example how much I have left this month or whether I can afford something.",
       bullets: [
-        "A Tauri and React desktop app and the MCP server share one SQLite file and one financial engine, so what Hermes changes shows up in the app.",
+        "Built with Tauri v2 and React 19 for Windows desktop and Android; both apps and the MCP server share one financial engine and a Turso (libSQL) database (with local SQLite fallback), so what Hermes changes shows up across devices.",
         "The MCP server exposes 15 tools over stdio, and a skill file tells Hermes to read the current balance before it gives any advice.",
         "Income often arrives on an uncertain day, so each income has a window (say the 10th to the 15th) while bills have fixed dates. The projection draws two paths: an optimistic one where the money arrives at the start of the window and a conservative one where it arrives at the end, and the warnings use the conservative one.",
       ],
