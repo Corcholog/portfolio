@@ -20,20 +20,20 @@ export function SiteHeader({ locale, content }: Props) {
 
   return (
     <header className="border-line sticky top-0 z-40 border-b bg-[var(--header-bg)] backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-2 gap-y-1.5 px-4 py-2 sm:gap-x-4 sm:gap-y-2 sm:px-6 sm:py-3.5">
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-1.5 px-4 py-2 sm:gap-x-4 sm:px-6 sm:py-3">
         <a
           href="#top"
-          className="flex min-h-9 items-center gap-2.5 rounded-xl sm:min-h-10"
+          className="group flex min-h-9 items-center gap-2.5 rounded-lg sm:min-h-10"
         >
           <span
             aria-hidden
-            className="bg-accent text-on-accent shadow-cozy grid size-8 shrink-0 place-items-center rounded-xl sm:size-9"
+            className="bg-accent text-on-accent grid size-7 shrink-0 place-items-center rounded-lg motion-safe:transition-transform motion-safe:group-hover:rotate-45 sm:size-8"
           >
-            <svg viewBox="0 0 24 24" className="size-4" fill="currentColor">
+            <svg viewBox="0 0 24 24" className="size-3.5" fill="currentColor">
               <path d="M12 3 21 12 12 21 3 12Z" />
             </svg>
           </span>
-          <span className="font-display text-sm font-medium sm:text-xl">
+          <span className="font-display text-sm font-medium tracking-tight sm:text-lg">
             {meta.name}
           </span>
         </a>
@@ -45,6 +45,7 @@ export function SiteHeader({ locale, content }: Props) {
           <ThemeToggle label={theme.toggle} />
         </div>
       </div>
+      <div aria-hidden className="scroll-progress" />
     </header>
   );
 }

@@ -45,7 +45,7 @@ export function LanguageSwitcher({ current, label }: Props) {
 
   return (
     <nav aria-label={label}>
-      <ul className="border-line bg-chip flex items-center rounded-full border p-1">
+      <ul className="border-line bg-card/70 flex items-center rounded-lg border p-0.5">
         {locales.map((locale) => (
           <li key={locale}>
             <a
@@ -54,7 +54,7 @@ export function LanguageSwitcher({ current, label }: Props) {
               hrefLang={locale}
               aria-current={locale === current ? "true" : undefined}
               onClick={(event) => switchTo(locale, event)}
-              className="text-muted hover:bg-card hover:text-ink aria-[current=true]:bg-card aria-[current=true]:text-accent aria-[current=true]:shadow-cozy xs:px-2 inline-flex min-h-10 min-w-10 items-center justify-center rounded-full px-1 font-mono text-sm font-medium uppercase motion-safe:transition motion-safe:active:scale-[0.98] sm:min-w-11 sm:text-base"
+              className="text-muted hover:text-ink aria-[current=true]:bg-chip aria-[current=true]:text-accent inline-flex min-h-9 min-w-9 items-center justify-center rounded-md px-2 font-mono text-xs font-medium uppercase motion-safe:transition motion-safe:active:scale-[0.98] sm:min-h-9 sm:min-w-10 sm:text-sm"
             >
               {locale}
             </a>

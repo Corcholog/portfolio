@@ -36,6 +36,9 @@ export const es = {
     skip: "Saltar al contenido",
     expandImage: "Ver tamaño completo",
     close: "Cerrar",
+    copyEmail: "Copiar correo electrónico",
+    copied: "Copiado",
+    copyFailed: "No se pudo copiar",
   },
   hero: {
     location:
@@ -184,6 +187,7 @@ export const es = {
   },
   now: {
     flux: {
+      eyebrow: "En curso · Windows · Android · Turso · MCP",
       title: "Flux — flujo de caja personal, con un servidor MCP",
       intro:
         "Una app de finanzas personales para escritorio en Windows y Android que proyecta mi flujo de caja a 90 días, más un servidor MCP para que mi agente Hermes pueda leer y modificar los mismos datos. Le pregunto a Hermes desde la computadora o desde Telegram, por ejemplo cuánto me queda en el mes o si puedo comprar algo.",

@@ -58,13 +58,13 @@ export function NavLinks({ links, label }: Props) {
       aria-label={label}
       className="w-full sm:mx-auto sm:max-w-xl lg:w-auto lg:max-w-none"
     >
-      <ul className="border-line bg-chip flex gap-1 rounded-full border p-0.5 sm:p-1">
+      <ul className="border-line/70 flex gap-1 border-t pt-1.5 lg:border-t-0 lg:pt-0">
         {links.map((link) => (
           <li key={link.id} className="min-w-0 flex-1 sm:flex-none">
             <a
               href={`#${link.id}`}
               aria-current={active === link.id ? "location" : undefined}
-              className="text-muted hover:bg-card hover:text-ink aria-[current=location]:bg-accent aria-[current=location]:text-on-accent aria-[current=location]:shadow-cozy xs:px-3 flex min-h-9 items-center justify-center rounded-full px-1 text-sm font-medium whitespace-nowrap motion-safe:transition motion-safe:active:scale-[0.98] sm:min-h-11 sm:px-5 sm:text-base"
+              className="text-muted hover:bg-card/80 hover:text-ink aria-[current=location]:bg-chip aria-[current=location]:text-accent xs:px-3 flex min-h-9 items-center justify-center rounded-lg px-1.5 text-sm font-medium whitespace-nowrap motion-safe:transition motion-safe:active:scale-[0.98] sm:min-h-10 sm:px-4"
             >
               {link.label}
             </a>

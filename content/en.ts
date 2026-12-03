@@ -35,6 +35,9 @@ export const en = {
     skip: "Skip to content",
     expandImage: "View full size",
     close: "Close",
+    copyEmail: "Copy email address",
+    copied: "Copied",
+    copyFailed: "Copy failed",
   },
   hero: {
     location:
@@ -183,6 +186,7 @@ export const en = {
   },
   now: {
     flux: {
+      eyebrow: "Active · Windows · Android · Turso · MCP",
       title: "Flux — personal cash flow, with an MCP server",
       intro:
         "A personal finance app for Windows desktop and Android that projects my cash flow 90 days ahead, plus an MCP server so my Hermes agent can read and update the same data. I ask Hermes from my desktop or from Telegram, for example how much I have left this month or whether I can afford something.",

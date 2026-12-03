@@ -60,10 +60,10 @@ export function ThemeToggle({ label }: { label: string }) {
       type="button"
       onClick={toggle}
       aria-label={label}
-      className="border-line bg-chip text-muted hover:bg-card hover:text-ink inline-flex size-10 items-center justify-center rounded-full border motion-safe:transition motion-safe:active:scale-[0.98] sm:size-12"
+      className="border-line bg-card/70 text-muted hover:bg-chip hover:text-ink inline-flex size-10 items-center justify-center rounded-lg border motion-safe:transition motion-safe:active:scale-[0.98]"
     >
-      <Moon aria-hidden className="icon-moon size-5" />
-      <Sun aria-hidden className="icon-sun size-5" />
+      <Moon aria-hidden className="icon-moon size-4.5" />
+      <Sun aria-hidden className="icon-sun size-4.5" />
     </button>
   );
 }

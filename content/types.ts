@@ -68,6 +68,9 @@ export type Content = {
     skip: string;
     expandImage: string;
     close: string;
+    copyEmail: string;
+    copied: string;
+    copyFailed: string;
   };
   hero: {
     location: string;
@@ -84,6 +87,7 @@ export type Content = {
   timeline: Record<TimelineId, TimelineContent>;
   now: {
     flux: {
+      eyebrow: string;
       title: string;
       intro: string;
       bullets: string[];

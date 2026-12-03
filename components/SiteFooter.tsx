@@ -21,7 +21,7 @@ export function SiteFooter({ locale, content }: Props) {
           />
           {meta.name}
         </p>
-        <p>
+        <p className="font-mono text-xs">
           {ui.builtWith}
           <span aria-hidden> · </span>
           {ui.updated} {formatDate(lastUpdated, locale)}

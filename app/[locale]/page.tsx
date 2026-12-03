@@ -49,23 +49,35 @@ export default async function HomePage({ params }: PageProps) {
       <SiteHeader locale={locale} content={content} />
       <main id="main" className="mx-auto max-w-5xl px-4 pb-24 sm:px-6">
         <Hero locale={locale} content={content} />
-        <Section id="projects" title={section.projects}>
-          <div className="mt-8 flex flex-col gap-8">
-            {projectIds.map((id) => (
+        <Section id="projects" index="01" title={section.projects}>
+          <div className="mt-8 space-y-6">
+            {projectIds[0] && (
               <ProjectCard
-                key={id}
-                id={id}
-                project={content.projects[id]}
+                id={projectIds[0]}
+                index="01"
+                featured
+                project={content.projects[projectIds[0]]}
                 ui={ui}
               >
-                {id === "rekindle" && (
+                {projectIds[0] === "rekindle" && (
                   <RekindleEval locale={locale} content={content.evaluation} />
                 )}
               </ProjectCard>
-            ))}
+            )}
+            <div className="grid gap-6 lg:grid-cols-2">
+              {projectIds.slice(1).map((id, i) => (
+                <ProjectCard
+                  key={id}
+                  id={id}
+                  index={String(i + 2).padStart(2, "0")}
+                  project={content.projects[id]}
+                  ui={ui}
+                />
+              ))}
+            </div>
           </div>
         </Section>
-        <Section id="about" title={section.about} band>
+        <Section id="about" index="02" title={section.about} band>
           <div className="mt-8 grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="lg:col-start-1 lg:row-start-1">
               <AboutStory about={content.about} />
@@ -81,10 +93,10 @@ export default async function HomePage({ params }: PageProps) {
             </div>
           </div>
         </Section>
-        <Section id="now" title={section.now}>
+        <Section id="now" index="03" title={section.now}>
           <NowSection content={content} />
         </Section>
-        <Section id="contact" title={section.contact}>
+        <Section id="contact" index="04" title={section.contact}>
           <ContactSection locale={locale} content={content} />
         </Section>
       </main>
